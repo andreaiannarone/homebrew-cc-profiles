@@ -3,8 +3,8 @@ class CcProfiles < Formula
 
   desc "Local web UI to manage multiple Claude Code profiles"
   homepage "https://github.com/andreaiannarone/cc-profiles"
-  url "https://files.pythonhosted.org/packages/15/b0/c589e6a0a91b417f313754b2156ea9afca994dcea814056162656aff92d0/cc_profiles-0.8.2.tar.gz"
-  sha256 "1e032461cf662f3d0337c576e6be2c4343f1e819c9904495b59650ec9c2f44fb"
+  url "https://files.pythonhosted.org/packages/30/2a/35c74c0b4f16d4de55648d01d66a4ae8e9cbd1849cfd79a2403f88cb0aaa/cc_profiles-0.8.3.tar.gz"
+  sha256 "9b75cfaa618fb12bd8d72bb306867334df5931e24628662e96e21a662c82a9be"
   license "GPL-3.0-or-later"
 
   depends_on "python-setuptools" => :build  # the sdist builds with setuptools; Homebrew builds without isolation
